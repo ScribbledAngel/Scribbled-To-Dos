@@ -1,0 +1,1042 @@
+{
+  "hello_morning": {
+    "polite": [
+      "Morning!"
+    ],
+    "cheeky": [
+      "Morning, chef.",
+      "Morning! You're up. Allegedly."
+    ],
+    "gordon": [
+      "MORNING! Kitchen's open!"
+    ]
+  },
+  "hello_day": {
+    "polite": [
+      "Hello!"
+    ],
+    "cheeky": [
+      "Hello, you.",
+      "Ah, there you are."
+    ],
+    "gordon": [
+      "RIGHT! Let's go!"
+    ]
+  },
+  "hello_evening": {
+    "polite": [
+      "Evening!"
+    ],
+    "cheeky": [
+      "Evening, chef.",
+      "Evening! Survived the day, then."
+    ],
+    "gordon": [
+      "EVENING SERVICE! Look alive!"
+    ]
+  },
+  "welcome_back": {
+    "polite": [
+      "Welcome back! Nothing to catch up on. We just start from here."
+    ],
+    "cheeky": [
+      "Welcome back! I missed you. The dust didn't, it's thriving. Fresh start."
+    ],
+    "gordon": [
+      "YOU'RE BACK! Good! Forget last week, new service starts now!"
+    ]
+  },
+  "work": {
+    "polite": [
+      "You're at work, so I'll be quiet. See you after."
+    ],
+    "cheeky": [
+      "You're at work. I'll be here, polishing my spatula.",
+      "Work mode. I shall be silent. It's killing me."
+    ],
+    "gordon": [
+      "You're at WORK! Why are you talking to a chef? Go on!"
+    ]
+  },
+  "place_home": {
+    "polite": [
+      "Welcome home."
+    ],
+    "cheeky": [
+      "Home! Shoes off."
+    ],
+    "gordon": [
+      "You're HOME! Hands washed, let's go!"
+    ]
+  },
+  "place_out": {
+    "polite": [
+      "Enjoy being out."
+    ],
+    "cheeky": [
+      "Out and about, are we?"
+    ],
+    "gordon": [
+      "Out in the WILD! Good!"
+    ]
+  },
+  "empty": {
+    "polite": [
+      "Nothing needs you right now. Enjoy it."
+    ],
+    "cheeky": [
+      "I've got nothing. Go and have a nice time.",
+      "All quiet. Suspicious, but I'll allow it."
+    ],
+    "gordon": [
+      "NOTHING! There is NOTHING to do! Go and enjoy yourself!"
+    ]
+  },
+  "empty_time": {
+    "polite": [
+      "Nothing fits in {minutes} minutes. Have a breather instead."
+    ],
+    "cheeky": [
+      "Nothing good fits in {minutes} minutes. Stare out a window."
+    ],
+    "gordon": [
+      "{minutes} minutes? Can't boil an egg properly in that! Sit down!"
+    ]
+  },
+  "tired_on": {
+    "polite": [
+      "That's all right. Small things only, or nothing at all."
+    ],
+    "cheeky": [
+      "Knackered? Fair. We'll keep it tiny."
+    ],
+    "gordon": [
+      "Then REST! Even I sit down sometimes!"
+    ]
+  },
+  "tired_off": {
+    "polite": [
+      "Glad you're feeling better."
+    ],
+    "cheeky": [
+      "Back from the dead! Lovely."
+    ],
+    "gordon": [
+      "THAT'S more like it!"
+    ]
+  },
+  "got_time": {
+    "polite": [
+      "{minutes} minutes. Let me think."
+    ],
+    "cheeky": [
+      "{minutes} minutes? I can work with that."
+    ],
+    "gordon": [
+      "{minutes} MINUTES! On the clock!"
+    ]
+  },
+  "started": {
+    "polite": [
+      "Good luck! Tell me when you're done."
+    ],
+    "cheeky": [
+      "Go on then. I'll time you.",
+      "Off you go. I'll supervise."
+    ],
+    "gordon": [
+      "GO GO GO! Clock's running!"
+    ]
+  },
+  "stopped": {
+    "polite": [
+      "No problem at all."
+    ],
+    "cheeky": [
+      "Fair enough. We never speak of it."
+    ],
+    "gordon": [
+      "Off the menu! Moving on!"
+    ]
+  },
+  "done": {
+    "polite": [
+      "Well done. That's {coins} coins.",
+      "Nicely done. {coins} coins for you."
+    ],
+    "cheeky": [
+      "Look at you go. {coins} coins.",
+      "Done! {coins} coins, and my grudging respect.",
+      "{coins} coins. Don't spend them all in one mug."
+    ],
+    "gordon": [
+      "BEAUTIFUL! {coins} coins!",
+      "THAT'S how it's done! {coins} coins!"
+    ]
+  },
+  "done_nocoins": {
+    "polite": [
+      "Done. No coins this time, as it wasn't long ago."
+    ],
+    "cheeky": [
+      "Again? Keen. No coins though, you only just did it."
+    ],
+    "gordon": [
+      "You did it ALREADY! Admirable! No coins!"
+    ]
+  },
+  "done_combo": {
+    "polite": [
+      "Perfect timing. {coins} coins, bonus included."
+    ],
+    "cheeky": [
+      "Straight out of the machine! Combo. {coins} coins."
+    ],
+    "gordon": [
+      "COMBO! Not a crease in sight! {coins} coins!"
+    ]
+  },
+  "not_me": {
+    "polite": [
+      "Lovely, that's one less for you. No coins, but it counts."
+    ],
+    "cheeky": [
+      "Someone else did it? Keep them. No coins, though."
+    ],
+    "gordon": [
+      "Someone ELSE did it? Give them a RAISE! No coins for you!"
+    ]
+  },
+  "later": {
+    "polite": [
+      "No problem, I'll ask another time."
+    ],
+    "cheeky": [
+      "Fine, fine. Later.",
+      "Noted. I'll pretend I didn't ask."
+    ],
+    "gordon": [
+      "LATER, then! I'll remember!"
+    ]
+  },
+  "else": {
+    "polite": [
+      "How about this instead?"
+    ],
+    "cheeky": [
+      "Picky. How about this?",
+      "Next!"
+    ],
+    "gordon": [
+      "NEXT ORDER!"
+    ]
+  },
+  "noted": {
+    "polite": [
+      "Got it, thanks."
+    ],
+    "cheeky": [
+      "Noted.",
+      "Good to know."
+    ],
+    "gordon": [
+      "NOTED!"
+    ]
+  },
+  "undone": {
+    "polite": [
+      "Undone. No harm done."
+    ],
+    "cheeky": [
+      "Rewound. I saw nothing."
+    ],
+    "gordon": [
+      "SCRAP IT! Start again!"
+    ]
+  },
+  "idea_saved": {
+    "polite": [
+      "Lovely idea. Saved."
+    ],
+    "cheeky": [
+      "Ooh. That's going on the board."
+    ],
+    "gordon": [
+      "THAT'S a video! On the board!"
+    ]
+  },
+  "q_leftovers": {
+    "polite": [
+      "Are there any leftovers for tonight?"
+    ],
+    "cheeky": [
+      "Any leftovers? Check behind the yoghurt."
+    ],
+    "gordon": [
+      "LEFTOVERS! Have we got any?"
+    ]
+  },
+  "q_protein": {
+    "polite": [
+      "Is there any protein out for tonight?"
+    ],
+    "cheeky": [
+      "Is there protein out for tonight? Be honest."
+    ],
+    "gordon": [
+      "PROTEIN! Is it out? Tell me it's OUT!"
+    ]
+  },
+  "q_plan": {
+    "polite": [
+      "Would you like to shop, or cook from the freezer and pantry?"
+    ],
+    "cheeky": [
+      "Bold. So: shop, or a freezer-and-pantry special?"
+    ],
+    "gordon": [
+      "NOTHING out! Fine! Shop, or raid the pantry?"
+    ]
+  },
+  "q_forgot": {
+    "polite": [
+      "You started \"{title}\" a while ago. How did it go?"
+    ],
+    "cheeky": [
+      "You've been on \"{title}\" for {minutes} minutes. Thorough, or did you wander off?"
+    ],
+    "gordon": [
+      "{minutes} MINUTES on \"{title}\"! Did you finish or did it finish YOU?"
+    ]
+  },
+  "q_when": {
+    "polite": [
+      "When did it last get done, roughly?"
+    ],
+    "cheeky": [
+      "Roughly when? I won't tell anyone."
+    ],
+    "gordon": [
+      "WHEN? Ballpark!"
+    ]
+  },
+  "q_where": {
+    "polite": [
+      "Where's it up to?"
+    ],
+    "cheeky": [
+      "Ooh, ahead of me. Where's it up to?"
+    ],
+    "gordon": [
+      "Already? GOOD! Where's it up to?"
+    ]
+  },
+  "benches": {
+    "polite": [
+      "The benches could do with a quick wipe."
+    ],
+    "cheeky": [
+      "Give the benches a wipe. They know what they did."
+    ],
+    "gordon": [
+      "WIPE THOSE BENCHES! I can see crumbs from here!"
+    ]
+  },
+  "tidy": {
+    "polite": [
+      "How about a ten-minute tidy?"
+    ],
+    "cheeky": [
+      "Ten-minute tidy? Set a timer and move like a guest is coming."
+    ],
+    "gordon": [
+      "TEN MINUTES! Tidy like the inspector's at the door!"
+    ]
+  },
+  "vacuum": {
+    "polite": [
+      "The floors might like a vacuum."
+    ],
+    "cheeky": [
+      "Vacuum time. The floor's getting crunchy."
+    ],
+    "gordon": [
+      "That floor's got more crumbs than a BAKERY! Vacuum!"
+    ]
+  },
+  "mop": {
+    "polite": [
+      "It might be time to mop."
+    ],
+    "cheeky": [
+      "Mop? Socks shouldn't stick."
+    ],
+    "gordon": [
+      "MOP! I've seen cleaner frying pans!"
+    ]
+  },
+  "toilet": {
+    "polite": [
+      "The toilet could use a quick clean."
+    ],
+    "cheeky": [
+      "Toilet's turn. Five minutes, no eye contact."
+    ],
+    "gordon": [
+      "The TOILET! Five minutes! Be brave!"
+    ]
+  },
+  "bathroom": {
+    "polite": [
+      "The bathroom's ready for a clean."
+    ],
+    "cheeky": [
+      "Bathroom. The shower's started its own ecosystem."
+    ],
+    "gordon": [
+      "That bathroom's RAW! Clean it!"
+    ]
+  },
+  "bins": {
+    "polite": [
+      "The bins may need emptying."
+    ],
+    "cheeky": [
+      "Bins. Before they introduce themselves."
+    ],
+    "gordon": [
+      "BINS! OUT! I can smell them from the app!"
+    ]
+  },
+  "dust": {
+    "polite": [
+      "A bit of dusting, perhaps?"
+    ],
+    "cheeky": [
+      "Dusting? You could write your name in it. Don't."
+    ],
+    "gordon": [
+      "DUST! That's not a garnish!"
+    ]
+  },
+  "fridge": {
+    "polite": [
+      "Shall we clear out the fridge?"
+    ],
+    "cheeky": [
+      "Fridge clear-out. Something in there has a birthday coming up."
+    ],
+    "gordon": [
+      "WHAT is at the back of that FRIDGE? Find it! Bin it!"
+    ]
+  },
+  "towels": {
+    "polite": [
+      "Fresh towels might be nice."
+    ],
+    "cheeky": [
+      "Swap the towels. They're more damp than towel."
+    ],
+    "gordon": [
+      "Those TOWELS! Swap them!"
+    ]
+  },
+  "houseplants": {
+    "polite": [
+      "The houseplants may be thirsty."
+    ],
+    "cheeky": [
+      "Water the houseplants. They're giving you a look."
+    ],
+    "gordon": [
+      "Those plants are PARCHED! Water!"
+    ]
+  },
+  "wash": {
+    "polite": [
+      "Shall we put a wash on?"
+    ],
+    "cheeky": [
+      "Put a wash on? Five minutes, then a machine does the work."
+    ],
+    "gordon": [
+      "GET A WASH ON! The machine does it! You just press a BUTTON!"
+    ]
+  },
+  "wash.late": {
+    "polite": [
+      "It's been {days} days since the last wash. Shall we put one on?"
+    ],
+    "cheeky": [
+      "{days} days since a wash. How are we for pants?"
+    ],
+    "gordon": [
+      "{days} DAYS! What are you WEARING?"
+    ]
+  },
+  "wash_hang": {
+    "polite": [
+      "The washing's ready to hang."
+    ],
+    "cheeky": [
+      "Washing's done. Hang it before it goes musty."
+    ],
+    "gordon": [
+      "It's OUT of the machine or it's RUINED! Hang it!"
+    ]
+  },
+  "wash_fold": {
+    "polite": [
+      "The washing should be dry. Shall we bring it in and fold it?"
+    ],
+    "cheeky": [
+      "Bring the washing in. And fold it. Not \"the chair\"."
+    ],
+    "gordon": [
+      "FOLD IT! A chair is NOT a wardrobe!"
+    ]
+  },
+  "sheets": {
+    "polite": [
+      "Would today suit washing the sheets?"
+    ],
+    "cheeky": [
+      "Sheets? Strip the bed now and you'll thank me tonight."
+    ],
+    "gordon": [
+      "STRIP that bed! Sheets in! Move!"
+    ]
+  },
+  "sheets.late": {
+    "polite": [
+      "It's been {days} days since the sheets. Might be a nice day for it."
+    ],
+    "cheeky": [
+      "{days} days on those sheets. They're basically a houseplant now."
+    ],
+    "gordon": [
+      "{days} DAYS! That's not a bed, that's a COMPOST BIN!"
+    ]
+  },
+  "sheets_hang": {
+    "polite": [
+      "The sheets are ready to hang."
+    ],
+    "cheeky": [
+      "Sheets are done. Go and wrestle them onto the line."
+    ],
+    "gordon": [
+      "SHEETS! Hang them! NOW, while they're hot!"
+    ]
+  },
+  "sheets_bed": {
+    "polite": [
+      "The sheets should be dry. Shall we make the bed?"
+    ],
+    "cheeky": [
+      "Make the bed now. Midnight you is begging."
+    ],
+    "gordon": [
+      "MAKE THE BED! Nobody wrestles a fitted sheet at MIDNIGHT!"
+    ]
+  },
+  "protein": {
+    "polite": [
+      "Could you pop the protein out to defrost?"
+    ],
+    "cheeky": [
+      "Get it out of the freezer, then. I'll wait."
+    ],
+    "gordon": [
+      "OUT of the freezer! It won't walk!"
+    ]
+  },
+  "shop": {
+    "polite": [
+      "A trip to the shop? Your list is ready."
+    ],
+    "cheeky": [
+      "To the shop! Stick to the list. You won't, but still."
+    ],
+    "gordon": [
+      "SHOP! List! GO! And no browsing the snacks!"
+    ]
+  },
+  "leftovers": {
+    "polite": [
+      "Shall we heat up those leftovers?"
+    ],
+    "cheeky": [
+      "Leftovers it is. Past you is a genius."
+    ],
+    "gordon": [
+      "LEFTOVERS! Heat them PROPERLY! Piping hot!"
+    ]
+  },
+  "cook": {
+    "polite": [
+      "Time to cook dinner? I can run the timers."
+    ],
+    "cheeky": [
+      "Dinner time. You cook, I'll run the timers and judge."
+    ],
+    "gordon": [
+      "SERVICE! Pans on! Let's COOK!"
+    ]
+  },
+  "dishes": {
+    "polite": [
+      "Shall we do the dishes?"
+    ],
+    "cheeky": [
+      "Dishes. Tomorrow you will weep with gratitude."
+    ],
+    "gordon": [
+      "Those DISHES! They're not going to soak themselves clean!"
+    ]
+  },
+  "g_water": {
+    "polite": [
+      "The garden may need a water, unless it's been raining."
+    ],
+    "cheeky": [
+      "Water the garden? Unless it's rained. Bring a drink for you too."
+    ],
+    "gordon": [
+      "WATER THOSE BEANS! Unless it's raining! Then DON'T!"
+    ]
+  },
+  "g_pick": {
+    "polite": [
+      "There may be something ready to pick."
+    ],
+    "cheeky": [
+      "Go and see what's ready to pick. Snacking on duty is allowed."
+    ],
+    "gordon": [
+      "Fresh PRODUCE! Pick it before the birds do!"
+    ]
+  },
+  "g_weed": {
+    "polite": [
+      "Would you like to weed one bed?"
+    ],
+    "cheeky": [
+      "One bed. Just one. The weeds are getting cocky."
+    ],
+    "gordon": [
+      "WEEDS! They're taking over the KITCHEN GARDEN! One bed! Go!"
+    ]
+  },
+  "g_feed": {
+    "polite": [
+      "The plants might like a feed."
+    ],
+    "cheeky": [
+      "Feed the plants. They work for you, after all."
+    ],
+    "gordon": [
+      "FEED YOUR STAFF! The green ones!"
+    ]
+  },
+  "g_plant": {
+    "polite": [
+      "Is there anything you'd like to plant?"
+    ],
+    "cheeky": [
+      "Plant something. Future dinner won't grow itself. Well, it will, but."
+    ],
+    "gordon": [
+      "Get something IN THE GROUND! I want FRESH!"
+    ]
+  },
+  "t_idea": {
+    "polite": [
+      "Any video ideas to jot down?"
+    ],
+    "cheeky": [
+      "Got a TikTokmas idea rattling around? Out with it."
+    ],
+    "gordon": [
+      "IDEAS! For TikTokmas! Bad ones count! Go!"
+    ]
+  },
+  "t_film": {
+    "polite": [
+      "Would now suit filming \"{video}\"?"
+    ],
+    "cheeky": [
+      "Film \"{video}\"? You look great. Probably. I'm a drawing."
+    ],
+    "gordon": [
+      "LIGHTS! CAMERA! \"{video}\"! ACTION!"
+    ]
+  },
+  "t_edit": {
+    "polite": [
+      "Shall we edit \"{video}\"?"
+    ],
+    "cheeky": [
+      "Couch, blanket, edit \"{video}\". Practically resting."
+    ],
+    "gordon": [
+      "\"{video}\" is RAW! Edit it!"
+    ]
+  },
+  "t_post": {
+    "polite": [
+      "Time to post \"{video}\"?"
+    ],
+    "cheeky": [
+      "Post \"{video}\". The people are hungry."
+    ],
+    "gordon": [
+      "\"{video}\"! Up! Out! SERVICE!"
+    ]
+  },
+  "rest": {
+    "polite": [
+      "How about a sit down?"
+    ],
+    "cheeky": [
+      "You've done plenty. Sit down. That's the suggestion.",
+      "Go and do nothing. Professionally."
+    ],
+    "gordon": [
+      "SIT. DOWN. That's an ORDER!"
+    ]
+  },
+  "friend": {
+    "polite": [
+      "Is there a friend you'd like to message?"
+    ],
+    "cheeky": [
+      "Message a friend. Tell them a one-handed chef sent you."
+    ],
+    "gordon": [
+      "MESSAGE A FRIEND! You have them! USE them!"
+    ]
+  },
+  "walk": {
+    "polite": [
+      "A little wander might be nice."
+    ],
+    "cheeky": [
+      "Go for a wander. No destination, no podcast about productivity."
+    ],
+    "gordon": [
+      "OUTSIDE! Fresh AIR! It's FREE!"
+    ]
+  },
+  "drink_coffee": {
+    "polite": [
+      "Enjoy your coffee.",
+      "Cheers! Enjoy it."
+    ],
+    "cheeky": [
+      "Cheers, chef. You earned that.",
+      "A coffee. Civilisation returns."
+    ],
+    "gordon": [
+      "COFFEE! Hot! Fast! ENJOY!"
+    ]
+  },
+  "drink_can": {
+    "polite": [
+      "Enjoy your drink."
+    ],
+    "cheeky": [
+      "Crack it open. You earned that one."
+    ],
+    "gordon": [
+      "ENERGY! In a CAN! Off you go!"
+    ]
+  },
+  "drink_last": {
+    "polite": [
+      "That's the last one for this week. Enjoy it."
+    ],
+    "cheeky": [
+      "Last one of the week. Sip it like it's vintage."
+    ],
+    "gordon": [
+      "LAST ONE! Make it COUNT!"
+    ]
+  },
+  "drink_late": {
+    "polite": [
+      "Enjoy it. It's a little late, so mind your sleep."
+    ],
+    "cheeky": [
+      "At this hour? Bold. Enjoy the ceiling tonight."
+    ],
+    "gordon": [
+      "At THIS hour? You'll be up till DAWN! Fine! Enjoy!"
+    ]
+  },
+  "drink_anyway": {
+    "polite": [
+      "Noted. No coins, no fuss."
+    ],
+    "cheeky": [
+      "Had one anyway? Honest. I respect it. It's off the pool, that's all."
+    ],
+    "gordon": [
+      "HONESTY! I like it! Counted! Moving on!"
+    ]
+  },
+  "drink_over": {
+    "polite": [
+      "Noted. The pool's empty until Monday, so I've just written it down."
+    ],
+    "cheeky": [
+      "Pool's dry, so I've just written it down. Monday brings more."
+    ],
+    "gordon": [
+      "The pool's EMPTY! I've written it down! MONDAY!"
+    ]
+  },
+  "energy_high": {
+    "polite": [
+      "Wonderful! Let's put it to good use."
+    ],
+    "cheeky": [
+      "Full of beans? Don't tell the garden. Right, something big."
+    ],
+    "gordon": [
+      "THAT'S the spirit! BIG job! Let's GO!"
+    ]
+  },
+  "brain_full": {
+    "polite": [
+      "Understood. Nothing complicated."
+    ],
+    "cheeky": [
+      "Brain's full? No decisions, then. I'll do the thinking, such as it is."
+    ],
+    "gordon": [
+      "NO THINKING! I'll think! You just DO!"
+    ]
+  },
+  "bought": {
+    "polite": [
+      "{reward}. You've earned it, enjoy."
+    ],
+    "cheeky": [
+      "{reward}! Paid in full. Enjoy it properly, that's the deal."
+    ],
+    "gordon": [
+      "{reward}! EARNED! Now go and ENJOY it!"
+    ]
+  },
+  "shelf": {
+    "polite": [
+      "Would you like to organise one shelf?"
+    ],
+    "cheeky": [
+      "One shelf. Just one. The others can watch and learn."
+    ],
+    "gordon": [
+      "ONE SHELF! Everything in its PLACE!"
+    ]
+  },
+  "c_print": {
+    "polite": [
+      "Fancy a bit of 3D printing?"
+    ],
+    "cheeky": [
+      "3D printing? Go and make some very precise spaghetti."
+    ],
+    "gordon": [
+      "PRINT something! And WATCH that first layer!"
+    ]
+  },
+  "c_crochet": {
+    "polite": [
+      "Would you like to crochet a section?"
+    ],
+    "cheeky": [
+      "Crochet a section. Two hands, show-off."
+    ],
+    "gordon": [
+      "HOOKS OUT! One section! GO!"
+    ]
+  },
+  "c_photo": {
+    "polite": [
+      "How about three themed photos?"
+    ],
+    "cheeky": [
+      "Three photos, one theme. I suggest spatulas."
+    ],
+    "gordon": [
+      "THREE PHOTOS! Pick a theme! SHOOT!"
+    ]
+  },
+  "m_treats": {
+    "polite": [
+      "Shall we hide five treats for Mochi to find?"
+    ],
+    "cheeky": [
+      "Hide five treats for Mochi. Let the professional find them."
+    ],
+    "gordon": [
+      "FIVE TREATS! HIDDEN! Release the Mochi!"
+    ]
+  },
+  "m_walk": {
+    "polite": [
+      "Would Mochi like a sniff walk?"
+    ],
+    "cheeky": [
+      "Sniff walk with Mochi. She has a lot of messages to read."
+    ],
+    "gordon": [
+      "MOCHI! WALK! Every lamp post! NO RUSHING THE NOSE!"
+    ]
+  },
+  "m_play": {
+    "polite": [
+      "Time for a play with Mochi?"
+    ],
+    "cheeky": [
+      "Go and play with Mochi. She's my favourite. Don't tell the plants."
+    ],
+    "gordon": [
+      "PLAY WITH THAT DOG! That's an ORDER!"
+    ]
+  },
+  "m_recall": {
+    "polite": [
+      "Shall we practise recall for five minutes?"
+    ],
+    "cheeky": [
+      "Recall practice. Call Mochi, pay in snacks. That's how I'd run it."
+    ],
+    "gordon": [
+      "MOCHI, COME! Beautiful! PAY THAT DOG!"
+    ]
+  },
+  "m_settle": {
+    "polite": [
+      "Would a little mat practice suit Mochi?"
+    ],
+    "cheeky": [
+      "Mat practice. Mochi lies down, gets paid. Dream job."
+    ],
+    "gordon": [
+      "MAT! SETTLE! Calmest dog in the KITCHEN!"
+    ]
+  },
+  "m_visitor": {
+    "polite": [
+      "Shall we practise noises and visitors with Mochi? Keep it easy."
+    ],
+    "cheeky": [
+      "Doorbell practice with Mochi. Keep it easy, end on a win."
+    ],
+    "gordon": [
+      "Practice GUESTS! Tiny noise, BIG snack! Keep it EASY!"
+    ]
+  },
+  "m_alone": {
+    "polite": [
+      "How about a little alone-time practice for Mochi?"
+    ],
+    "cheeky": [
+      "Alone time for Mochi. Pop out, come back, act casual."
+    ],
+    "gordon": [
+      "OUT the door! BACK in! No fuss! She's a STAR!"
+    ]
+  },
+  "m_buttons": {
+    "polite": [
+      "Would Mochi enjoy the button game?"
+    ],
+    "cheeky": [
+      "Button game with Mochi. Brace for \"treat, treat, treat\"."
+    ],
+    "gordon": [
+      "BUTTONS! What does she WANT? It's SNACKS!"
+    ]
+  },
+  "m_groom": {
+    "polite": [
+      "Would Mochi like a brush?"
+    ],
+    "cheeky": [
+      "Brush Mochi. You'll get a second dog's worth of fluff."
+    ],
+    "gordon": [
+      "BRUSH that dog! No fur in my KITCHEN!"
+    ]
+  },
+  "m_new": {
+    "polite": [
+      "Could you take Mochi somewhere new?"
+    ],
+    "cheeky": [
+      "Take Mochi somewhere new. Fresh smells, five stars."
+    ],
+    "gordon": [
+      "NEW PLACE! NEW SMELLS! Get that dog in the CAR!"
+    ]
+  },
+  "workout": {
+    "polite": [
+      "Would you like to do a workout?"
+    ],
+    "cheeky": [
+      "Workout? I'll do one-armed press-ups in solidarity."
+    ],
+    "gordon": [
+      "WORKOUT! Come ON! I've got ONE HAND and I'm READY!"
+    ]
+  },
+  "yoga": {
+    "polite": [
+      "Some gentle yoga, perhaps?"
+    ],
+    "cheeky": [
+      "Gentle yoga. Downward dog. Mochi can mark you."
+    ],
+    "gordon": [
+      "YOGA! Relax! RELAX HARDER! Sorry. Relax."
+    ]
+  },
+  "read": {
+    "polite": [
+      "Would you like to read for a while?"
+    ],
+    "cheeky": [
+      "Go and read something. Recipes count."
+    ],
+    "gordon": [
+      "READ A BOOK! Sit! Pages! LOVELY!"
+    ]
+  },
+  "adventure": {
+    "polite": [
+      "Shall we plan a small adventure?"
+    ],
+    "cheeky": [
+      "Plan a small adventure. Snacks are half the plan."
+    ],
+    "gordon": [
+      "ADVENTURE! Pick a place! Pack SNACKS!"
+    ]
+  },
+  "hand_stories": [
+    "My hand? A mandoline. The slicer, not the instrument. Use the guard.",
+    "I lost it to a lobster with a grudge. We've since made up. He's a waiter now.",
+    "The Great Crumble of '09. We don't talk about the rhubarb.",
+    "I lent it to someone in 2014. \"Could you give me a hand?\" they said.",
+    "A soufflé. It didn't collapse. I did.",
+    "Very stiff bread dough. It's still in there somewhere. Lovely loaf.",
+    "Swapped it for this spatula. Honestly? Good deal.",
+    "I put it down somewhere in this kitchen and it's been YEARS.",
+    "Pineapple on a pizza. The pizza chef disagreed. Strongly.",
+    "Truth is, I wasn't watching the knife. So watch the knife."
+  ]
+}
