@@ -96,7 +96,7 @@ These are real drinks. Each week has a fixed pool, and you earn your way through
 
 ### How it works
 
-1. **Set the pool.** For example 5 coffees and 3 energy drinks a week†. It refills on Monday.
+1. **The pool is 5 coffees and 3 energy drinks a week.** It refills on Monday, and you can change it in settings.
 2. **Do things, earn coins.**
 3. **Spend coins on a drink when you have it.** Tap the cup or can, it comes out of the pool, and Pip toasts you.
 4. **When the pool is empty, it's empty.** No amount of coins buys a fourth can.
@@ -308,7 +308,6 @@ None of these block the plan. The default applies unless you say otherwise.
 
 | Question | Default |
 |---|---|
-| How many coffees and energy drinks a week? | 5 coffees, 3 energy drinks |
 | Is the first coffee of the day free? | Yes |
 | Caffeine cut-off time? | 2pm |
 | How many TikTokmas videos? | 24 |
